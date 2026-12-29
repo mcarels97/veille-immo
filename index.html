@@ -246,7 +246,7 @@ body.has-compare .foot{padding-bottom:90px}
    </div>
    <div class="sub2"> · <b>6</b> lots d'enchères judiciaires à venir · <b>46</b> terrains constructibles ≤ 150 k€ (≥ 350 m²) à ≤ 25 min de Limonest, ≤ 30 min si coup de cœur · <b>35</b> maisons ≥ 90 m², ≤ 300 k€ travaux compris à ≤ 25 min de Limonest, ≤ 30 min si coup de cœur</div>
   </div>
-  <div class="stamp">Mis à jour<br><b>29/12/2026 21:58</b></div>
+  <div class="stamp">Mis à jour<br><b>29/12/2026 22:02</b></div>
  </div>
 </header>
 
@@ -2431,7 +2431,7 @@ body.has-compare .foot{padding-bottom:90px}
   </section>
  </details>
 
- <footer class="foot">Board généré automatiquement le 29/12/2026 à 21:58 · 1554 annonces analysées · 51 dossiers A/B · données publiques (Bien'ici, DVF, Carte des loyers, SSMSI, QPV, SNCF, geo.api) — à confirmer par documents/visite. Raccourcis : / recherche · t Fiches/Tableau · c effacer la comparaison · Échap fermer le panneau.</footer>
+ <footer class="foot">Board généré automatiquement le 29/12/2026 à 22:02 · 1554 annonces analysées · 51 dossiers A/B · données publiques (Bien'ici, DVF, Carte des loyers, SSMSI, QPV, SNCF, geo.api) — à confirmer par documents/visite. Raccourcis : / recherche · t Fiches/Tableau · c effacer la comparaison · Échap fermer le panneau.</footer>
 </div>
 <div id="compareBar" class="comparebar hidden" aria-live="polite">
  <span><b id="compareCount">0</b> sélectionné(s)</span>
@@ -2763,6 +2763,7 @@ body.has-compare .foot{padding-bottom:90px}
   if (fconf) fconf.addEventListener('change', apply);
   if (frisk) frisk.addEventListener('change', apply);
   if (fsuivi) fsuivi.addEventListener('change', apply);
+  if (exportCsv) exportCsv.addEventListener('click', exportCsv);
   if (copyCompare) copyCompare.addEventListener('click', function(){
     function done(){ showToast('Lien de comparaison copié.'); }
     function fallback(){
