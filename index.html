@@ -170,11 +170,11 @@ footer.foot{color:var(--muted);font-size:11.5px;padding:16px 0 44px;text-align:c
    </div>
    <div class="sub2"> · <b>6</b> lots d'enchères judiciaires à venir · <b>46</b> terrains constructibles ≤ 150 k€ (≥ 350 m²) à ≤ 25 min de Limonest, ≤ 30 min si coup de cœur</div>
   </div>
-  <div class="stamp">Mis à jour<br><b>29/12/2026 11:53</b></div>
+  <div class="stamp">Mis à jour<br><b>29/12/2026 11:56</b></div>
  </div>
 </header>
 <nav class="nav" aria-label="Sections du board"><div class="wrap">
-<a href="#cards">Fiches</a><a href="#tablewrap">Tableau</a><a href="#encheres">Enchères</a><a href="#carte">Carte</a><a href="#terrains">Terrains</a><a href="#anomalies">Anomalies</a><a href="#suivi">Suivi</a><a href="#method">Méthode</a>
+<a href="#cards">Fiches</a><a href="#tablewrap">Tableau</a><a href="#encheres">Enchères</a><a href="#carte">Carte</a><a href="#terrains">Terrains</a><a href="#anomalies">Anomalies</a><a href="#suivi">Suivi</a><a href="#historique">Historique</a><a href="#method">Méthode</a>
 </div></nav>
 
 <div class="wrap">
@@ -1431,6 +1431,11 @@ footer.foot{color:var(--muted);font-size:11.5px;padding:16px 0 44px;text-align:c
   <p style="font-size:12.5px;color:#334155">Watchlist locale (<code>state/suivi.json</code>). Modification : <code>python3 suivi.py add &lt;id&gt;</code> / <code>set &lt;id&gt; statut=...</code>, puis régénération du board.</p>
   <table class="cmp"><thead><tr><th>ID</th><th>Ville</th><th class="n">Prix</th><th class="n">Grade</th><th>Statut</th><th>Contact</th><th class="n">Next</th><th>Notes</th></tr></thead><tbody><tr><td colspan="8">Aucun dossier suivi. Utiliser <code>python3 suivi.py add &lt;id&gt;</code>.</td></tr></tbody></table>
 </section>
+ <section class="method" id="historique">
+  <h3>Historique des prix <span class="hint">0 variation(s) ≥ 2 %</span></h3>
+  <p style="font-size:12.5px;color:#334155">Détectée par <code>state/history.json</code> (un point par annonce et jour de run). Les baisses/retraits de ≥ 2 % sont listés ; la baisse réelle dépend du retrait/renouvellement de l'annonce, à confirmer.</p>
+  <table class="cmp"><thead><tr><th>ID</th><th>Ville</th><th class="n">Date</th><th class="n">Prix</th><th class="n">Variation</th></tr></thead><tbody><tr><td colspan="5">Aucune variation significative dans l’historique.</td></tr></tbody></table>
+</section>
  
  
  
@@ -1527,7 +1532,7 @@ footer.foot{color:var(--muted);font-size:11.5px;padding:16px 0 44px;text-align:c
   </div>
  </section>
 
- <footer class="foot">Board généré automatiquement le 29/12/2026 à 11:53 · 1570 annonces analysées · 46 dossiers A/B · données publiques (Bien'ici, DVF, Carte des loyers, SSMSI, QPV, SNCF, geo.api) — à confirmer par documents/visite.</footer>
+ <footer class="foot">Board généré automatiquement le 29/12/2026 à 11:56 · 1570 annonces analysées · 46 dossiers A/B · données publiques (Bien'ici, DVF, Carte des loyers, SSMSI, QPV, SNCF, geo.api) — à confirmer par documents/visite.</footer>
 </div>
 <script>
 (function(){
