@@ -168,11 +168,11 @@ footer.foot{color:var(--muted);font-size:11.5px;padding:16px 0 44px;text-align:c
    </div>
    <div class="sub2"> · <b>6</b> lots d'enchères judiciaires à venir · <b>46</b> terrains constructibles ≤ 150 k€ (≥ 350 m²) à ≤ 25 min de Limonest, ≤ 30 min si coup de cœur</div>
   </div>
-  <div class="stamp">Mis à jour<br><b>29/12/2026 08:46</b></div>
+  <div class="stamp">Mis à jour<br><b>29/12/2026 08:48</b></div>
  </div>
 </header>
 <nav class="nav" aria-label="Sections du board"><div class="wrap">
-<a href="#cards">Fiches</a><a href="#tablewrap">Tableau</a><a href="#cplus">C+</a><a href="#verifier">À vérifier</a><a href="#encheres">Enchères</a><a href="#carte">Carte</a><a href="#terrains">Terrains</a><a href="#maisons">Maisons</a><a href="#method">Méthode</a>
+<a href="#cards">Fiches</a><a href="#tablewrap">Tableau</a><a href="#cplus">C+</a><a href="#verifier">À vérifier</a><a href="#encheres">Enchères</a><a href="#carte">Carte</a><a href="#terrains">Terrains</a><a href="#method">Méthode</a>
 </div></nav>
 
 <div class="wrap">
@@ -391,7 +391,7 @@ footer.foot{color:var(--muted);font-size:11.5px;padding:16px 0 44px;text-align:c
    </div>
   </div>
   <p style="font-size:12.5px;color:#334155;margin:12px 0 0"><b>Terrains constructibles (tableau + carte)</b> : collectés sur Bien'ici (<i>propertyType terrain</i>, depts 69/42/01/38, sans plafond de prix pour la référence de marché), Paruvendu et 11 agences locales, dédoublonnés, géolocalisés, puis chronométrés en voiture depuis le <b>84 rue Sans Souci, Limonest</b> (OSRM). Retenus : annonces ≤ 150 k€ dont le texte ne dit pas « non constructible / terrain agricole / de loisirs », trajet ≤ 25 min ; seuls les terrains retenus figurent sur la carte. Le prix/m² est comparé à la médiane des terrains constructibles du même secteur 25 min (tous prix, ~380 annonces). Constructibilité et viabilisation = déclaratif de l'annonce, à vérifier (PLU, certificat d'urbanisme en mairie).</p>
-  <p style="font-size:12.5px;color:#334155;margin:8px 0 0"><b>Maisons pour un premier achat (tableau + carte)</b> : collectées sur Bien'ici (<i>propertyType house</i>, depts 69/42/01/38), Paruvendu (cartes HTML maisons) et agences locales ; descriptions lues systématiquement : commune réelle corrigée quand l'annonce est publiée dans une autre commune (ex. maison à Morancé publiée à Limonest), signaux rédhibitoires (ruine, gros travaux, hors d'eau, servitude, grange/préau, copropriété), atouts, état, DPE. Critères : <b>surface ≥ 90 m²</b>, <b>prix + travaux estimés ≤ 300 k€</b> (barème veille état + DPE, + 15 % d'aléas), <b>jardin/terrain</b>, <b>hors maison de ville</b>, <b>DPE ≠ G</b>, sans signal rédhibitoire, exclus viager/sous compromis/VEFA ; trajet ≤ 25 min, ou 25–30 min seulement pour un vrai coup de cœur (décote ≥ 25 % vs médiane ou ≥ 20 % sous DVF, surface ≥ 100 m², DPE A–E). Tri : proximité d'abord, puis €/m². Comparaison DVF = médiane des ventes réelles maisons de la commune (n ≥ 5). DPE, surface et terrain = déclaratifs de l'annonce ; travaux à confirmer (visite, devis). SeLoger, Leboncoin, PAP et les grands réseaux bloquent l'accès automatisé depuis ce serveur (403 / DataDome).</p>
+  <p style="font-size:12.5px;color:#334155;margin:8px 0 0">
   <div class="mgrid" style="margin-top:16px">
    <div>
     <h4>Pondération du score /100</h4>
@@ -420,7 +420,7 @@ footer.foot{color:var(--muted);font-size:11.5px;padding:16px 0 44px;text-align:c
   </div>
  </section>
 
- <footer class="foot">Board généré automatiquement le 29/12/2026 à 08:46 · 1569 annonces analysées · 4 dossiers A/B · données publiques (Bien'ici, DVF, Carte des loyers, SSMSI, QPV, SNCF, geo.api) — à confirmer par documents/visite.</footer>
+ <footer class="foot">Board généré automatiquement le 29/12/2026 à 08:48 · 1569 annonces analysées · 4 dossiers A/B · données publiques (Bien'ici, DVF, Carte des loyers, SSMSI, QPV, SNCF, geo.api) — à confirmer par documents/visite.</footer>
 </div>
 <script>
 (function(){
@@ -584,7 +584,6 @@ footer.foot{color:var(--muted);font-size:11.5px;padding:16px 0 44px;text-align:c
   }, 0);
   L.control.layers(null, {
     'Biens immo A/B (dossiers suivis)': lBiens,
-    'Maisons ≤ 300 k€ (≤ 25 min)': lMais,
     'Terrains retenus ≤ 150 k€ (≤ 25 min)': lTerr,
     'Enchères judiciaires': lEnch
   }, {collapsed: false}).addTo(map);
